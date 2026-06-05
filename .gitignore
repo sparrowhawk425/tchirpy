@@ -1,0 +1,7 @@
+.env
+.nvmrc
+*.log
+
+.vscode/
+node_modules/
+dist
